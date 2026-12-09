@@ -109,5 +109,5 @@ testing, access other users' data, or use social engineering.
 ## Reporting
 
 Use GitHub's private “Report a vulnerability” flow when enabled. If private
-reporting is unavailable, contact the maintainer through their GitHub profile
+reporting is unavailable, email [security@kudworks.net](mailto:security@kudworks.net)
 without placing secrets or exploit details in a public issue.
